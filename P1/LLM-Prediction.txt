@@ -1,0 +1,47 @@
+Tool used: ChatGPT (OpenAI)
+
+Prompt used: Predict how Merge Sort, Quick Sort, and Heap Sort behave in terms of time complexity trends (not exact runtime) under the following input scenarios: Random arrays, Already sorted arrays, Reverse sorted arrays, Arrays with many duplicate values.
+
+Focus only on asymptotic trends (Big-O, Θ), not implementation details or constant factors.
+
+LLM Response: Under the given input scenarios, the time complexity trends of Merge Sort, Quick Sort, and Heap Sort are as follows:
+
+1. Random Arrays:
+
+Merge Sort: Θ(n log n) in all cases, including random input.
+
+Quick Sort: Average case Θ(n log n). With good pivot selection (e.g., randomized or median-based), performance remains Θ(n log n).
+
+Heap Sort: Θ(n log n) regardless of input distribution.
+
+2. Already Sorted Arrays:
+
+Merge Sort: Θ(n log n). It always divides the array and performs merges, so input order does not affect asymptotic complexity.
+
+Quick Sort: If a poor pivot strategy is used (e.g., always choosing the first or last element), the complexity degrades to Θ(n²). With randomized or balanced pivot selection, it remains Θ(n log n).
+
+Heap Sort: Θ(n log n). It does not benefit from pre-sorted input.
+
+3. Reverse Sorted Arrays:
+
+Merge Sort: Θ(n log n), unchanged from other cases.
+
+Quick Sort: Similar to the sorted case, performance becomes Θ(n²) with poor pivot selection, but remains Θ(n log n) with good pivot selection.
+
+Heap Sort: Θ(n log n), unaffected by reverse ordering.
+
+4. Arrays with Many Duplicate Values:
+
+Merge Sort: Θ(n log n). Duplicate values do not change its divide-and-conquer structure.
+
+Quick Sort: Standard two-way partitioning can degrade toward Θ(n²) if many equal elements are present. With three-way partitioning (handling equal elements separately), it remains Θ(n log n).
+
+Heap Sort: Θ(n log n), as duplicates do not significantly change heap operations.
+
+Overall Trend Summary:
+
+Merge Sort consistently runs in Θ(n log n) across all input types.
+
+Heap Sort consistently runs in Θ(n log n) across all input types.
+
+Quick Sort runs in Θ(n log n) on average but can degrade to Θ(n²) depending on pivot selection and input structure.

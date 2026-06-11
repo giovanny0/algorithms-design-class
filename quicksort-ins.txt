@@ -1,0 +1,25 @@
+Write a Python Quicksort program that reads from the command line and takes these two options:
+
+-c <python list>
+
+-f <text file>
+
+For the -c option, your program MUST return a sorted list using Quicksort algorithm.
+
+Examples:
+
+$ python3 <your_program> -c [9 5 2 7 8 1] [ 1 2 5 7 8 9]
+
+$ python3 <your program> -f <text_file> 
+
+Sorted X lists in 29.832 seconds with an average of 0.58 microseconds per list.
+
+Your program must output the time it took to sort all inputs in the text file.  Each line in the text file will be in the form of:
+
+9 5 2 7 8 1
+
+Which means your program will need to sort all lines in the text file.
+
+Any option that is not -c or -f will result in the following error: wrong argument passed.
+
+You are allowed to use all Code Developments tools available to you, including automatic code generation.

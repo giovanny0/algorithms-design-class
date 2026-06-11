@@ -1,0 +1,17 @@
+In this part of the project, the student must submit a PDF document answering the followin questions:
+
+Which predictions made by the LLM were correct?
+Which were misleading or oversimplified?
+Where did your own hypothesis differ from the LLM?
+What did you learn about:
+Algorithm analysis?
+Empirical evaluation?
+The limitations of Generative AI (if any)?
+The document must :
+
+Present results in tables and plots
+Compare:
+Algorithms
+Y axis - average time per list, X axis - scenario, and a line for each algorithm
+Y axis - total time, X axis - scenario, and a line for each algorithm
+Each plot must have a text refering the plot explaining the results.

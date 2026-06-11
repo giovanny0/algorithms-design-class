@@ -1,0 +1,33 @@
+My Hypotheses Based on Algorithm Structure
+
+Random Arrays:
+
+Merge Sort - Since Merge Sort always splits the array into two equal halves regardless of input order, I expect its recursion depth to remain balanced. Every level of recursion performs merging work proportional to the size of the subarrays. Because the structure of division does not depend on input arrangement, I predict stable performance with consistent merging effort across all levels.
+
+Quick Sort - With random arrays, partitions are likely to be reasonably balanced (assuming no pathological pivot choice). That would keep recursion depth near logarithmic. The number of comparisons should remain proportional to how evenly the pivot divides the data. I expect swaps to occur regularly during partitioning, but not excessively in one direction.
+
+Heap Sort - Heap construction will require percolating elements up or down depending on their position in the initial array. In random input, many elements will violate heap order and require adjustments. After the heap is built, repeated extraction of the max element will require re-heapifying. I expect consistent restructuring effort independent of initial randomness.
+
+Already Sorted Arrays
+
+Merge Sort - Since Merge Sort always divides evenly and merges regardless of order, I do not expect the algorithm to benefit from sorted input. The merge phase will still compare elements across subarrays even if they are already in order.
+
+Quick Sort - If the pivot is chosen poorly (for example, always taking the first or last element), the partitions could become extremely unbalanced in sorted input. That would increase recursion depth significantly and reduce efficiency. However if pivot selection is randomized or median-based, the recursion depth should remain controlled.
+
+Heap Sort - A sorted array does not necessarily satisfy the heap property. Therefore, heap construction will still require restructuring. The sorted nature of the input does not directly align with the parent-child relationships in a binary heap, so I do not expect meaningful performance improvement.
+
+Reverse Sorted Arrays
+
+Merge Sort - The divide-and-conquer structure remains unchanged, so I expect the same recursion behavior as with sorted input. The merge phase will still need to compare across halves, but the order itself should not affect how the recursion unfolds.
+
+Quick Sort - Reverse sorted input may produce highly unbalanced partitions if the pivot selection is deterministic and poorly chosen. This would increase recursion depth and reduce efficiency. The partitioning step would also involve many comparisons before completing each split.
+
+Heap Sort - Reverse order does not satisfy heap structure either. During heap construction, many elements may require movement to satisfy parent-child ordering. The restructuring work should remain similar in scale to other input types.
+
+Arrays with Many Duplicate Values
+
+Merge Sort - Duplicate values should not change how the array is divided. However during merging, comparisons between equal elements may increase slightly, but the overall structure and recursion depth remain unchanged.
+
+Quick Sort - If duplicates are not handled specially, many elements equal to the pivot could lead to inefficient partitioning, because they may repeatedly fall into one side of the partition. This could increase recursion depth. If a three-way partition strategy is used, grouping equal elements together, the algorithm should handle duplicates more efficiently.
+
+Heap Sort - Duplicates do not affect the structural requirements of the heap. However comparisons between equal elements may slightly reduce swaps if the heap condition is already satisfied. Overall restructuring effort should remain similar to other input cases.

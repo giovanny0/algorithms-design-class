@@ -1,0 +1,47 @@
+Project 1 – Experimental Comparison of Sorting Algorithms
+This project is a multi-stage experimental study of sorting algorithms.
+You will complete the project in sequential stages.
+
+Important:
+
+Each stage will become available only after the previous stage has been completed and submitted.
+
+You cannot revise earlier stages after moving forward.
+
+Project Goal
+The goal of this project is to experimentally compare sorting algorithms under different input conditions and to analyze how their behavior changes depending on the characteristics of the data.
+
+You will study the behavior of:
+
+Merge Sort
+
+Quick Sort
+
+Heap Sort
+
+Under the following input scenarios:
+
+Random arrays
+
+Already sorted arrays
+
+Reverse sorted arrays
+
+Arrays with many duplicate values
+
+What You Will Do
+Over multiple stages, you will:
+
+Make predictions about algorithm behavior
+
+Formulate your own hypotheses
+
+Implement sorting algorithms in Python
+
+Run controlled experiments using provided datasets
+
+Analyze and interpret results
+
+Draw conclusions based on experimental evidence
+
+This project emphasizes reasoning, experimentation, and analysis, not memorization.
